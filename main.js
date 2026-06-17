@@ -292,6 +292,7 @@ async function compressVideo(file, onProgress) {
 // ---- UI wiring ----
 
 dropZone.addEventListener('click', () => fileInput.click());
+fileInput.addEventListener('click', (e) => e.stopPropagation());
 dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
 dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
 dropZone.addEventListener('drop', (e) => {
