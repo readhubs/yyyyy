@@ -1,0 +1,19 @@
+{
+  "name": "video-compressor",
+  "version": "1.0.0",
+  "description": "Compress videos to under 20MB with minimal quality loss",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "mp4box": "^0.5.2",
+    "mp4-muxer": "^5.1.2"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
