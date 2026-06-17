@@ -196,7 +196,7 @@ async function compressVideo(file, onProgress) {
         height,
         bitrate: videoBitrate,
         latencyMode: 'quality',
-        avc: { format: 'annexb' },
+        avc: { format: 'avc' },
       });
 
       let framesEncoded = 0;
